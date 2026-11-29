@@ -27,7 +27,7 @@ jobs:
           node-version: "22"
 
       - name: Generate data.json from studio.item/v1 items
-        run: node scripts/build-shelf-index.mjs . --visibility=internal,public
+        run: node scripts/build-board-index.mjs . --visibility=internal,public
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
